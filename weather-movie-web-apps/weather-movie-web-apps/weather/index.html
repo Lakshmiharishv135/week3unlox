@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Weather App</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="weather.css"></head>
+<body>
+<header class="app-header"><a class="back" href="../">← All projects</a><span>☀️ Weather App</span></header>
+<main class="weather-wrap">
+  <p class="eyebrow">LIVE WEATHER</p><h1>How's the sky<br><span>where you are?</span></h1>
+  <form id="search-form" class="search-form"><input id="city-input" type="search" placeholder="Enter a city (e.g. Mysuru)" aria-label="City name" required><button type="submit">Search</button><button id="location-btn" class="secondary" type="button" title="Use my location">◎</button></form>
+  <p id="status" class="status" role="status">Search for a city to see its weather.</p>
+  <section id="weather-result" class="weather-result" aria-live="polite" hidden>
+    <div class="current-card"><div><p id="place" class="place"></p><p id="condition" class="condition"></p><p id="updated" class="muted"></p></div><div class="temperature"><span id="weather-icon">☀️</span><strong id="temperature">--°</strong></div>
+      <div class="metrics"><div><span>Feels like</span><strong id="feels">--°</strong></div><div><span>Humidity</span><strong id="humidity">--%</strong></div><div><span>Wind</span><strong id="wind">-- km/h</strong></div></div>
+    </div>
+    <h2>5-day forecast</h2><div id="forecast" class="forecast"></div>
+  </section>
+</main>
+<script src="weather.js"></script>
+</body></html>

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Movie Search App</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="movies.css"></head>
+<body>
+<header class="app-header"><a class="back" href="../">← All projects</a><span>🎬 Movie Search</span></header>
+<main class="movie-wrap">
+  <p class="eyebrow">MOVIE DISCOVERY</p><h1>Find a film<br><span>for tonight.</span></h1>
+  <form id="movie-form" class="movie-search"><input id="movie-query" type="search" placeholder="Search movies (e.g. Inception)" aria-label="Search movies" required><button>Search</button></form>
+  <p id="movie-status" class="status" role="status">Search for a movie to get started.</p>
+  <section id="movie-results" class="movie-grid" aria-live="polite"></section>
+</main>
+<script src="movies.js"></script>
+</body></html>
